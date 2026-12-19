@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OverAllSuite — skills & plugins for your AI coding agent</title>
+<meta name="description" content="The OverAll ecosystem: 18 curated agent skills plus three OpenCode plugins (costs, token speed, mascot Otto). One suite, one style — say it in plain language.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23ff8a2a' stroke-width='10'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+
+<nav class="topbar" aria-label="Main">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top"><span class="brand-o">O</span>verAllSuite</a>
+    <div class="nav-links">
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#plugins" data-i18n="nav.plugins">Plugins</a>
+      <a href="#install" data-i18n="nav.install">Install</a>
+      <a href="#links" data-i18n="nav.links">Links</a>
+    </div>
+    <button class="lang-btn" id="lang-toggle" type="button" aria-label="Switch language">Deutsch</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow" data-i18n="hero.eyebrow">The OverAll ecosystem for AI coding agents</p>
+      <h1><span data-i18n="hero.title1">One suite.</span> <span class="accent" data-i18n="hero.title2">Smarter agent.</span></h1>
+      <p class="tagline" data-i18n="hero.tagline">Eighteen curated skills that tell your agent how to work — plus three OpenCode plugins that show what it costs, how fast it runs, and keep Otto company. Curated by M-BSquared.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#install" data-i18n="hero.cta1">Get started</a>
+        <a class="btn ghost" href="#projects" data-i18n="hero.cta2">Browse the suite</a>
+      </div>
+      <div class="hero-stats">
+        <span><strong>4</strong> <span data-i18n="hero.stat1">projects</span></span>
+        <span><strong>18</strong> <span data-i18n="hero.stat2">skills in 5 areas</span></span>
+        <span><strong>MIT</strong> <span data-i18n="hero.stat3">licensed, open source</span></span>
+      </div>
+    </div>
+    <div class="otto-stage" aria-hidden="true">
+      <!-- Otto: the suite mascot — an O with two eyes -->
+      <svg class="otto-hero" viewBox="0 0 120 130" role="img" aria-label="Otto, the OverAllSuite mascot">
+        <ellipse cx="60" cy="122" rx="30" ry="5" fill="rgba(0,0,0,0.45)"/>
+        <circle cx="60" cy="62" r="40" fill="none" stroke="#ff8a2a" stroke-width="13"/>
+        <g class="otto-eyes">
+          <ellipse cx="47" cy="56" rx="8.5" ry="9.5" fill="#ffffff"/>
+          <ellipse cx="73" cy="56" rx="8.5" ry="9.5" fill="#ffffff"/>
+          <circle cx="48.5" cy="57.5" r="3.8" fill="#1b202c"/>
+          <circle cx="74.5" cy="57.5" r="3.8" fill="#1b202c"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section class="section" id="what">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 data-i18n="what.h">What is OverAllSuite?</h2>
+      <p class="section-sub" data-i18n="what.sub">One ecosystem around your AI coding agent: skills that shape how it works, plugins that make your OpenCode desktop and terminal smarter. Everything open source, everything local.</p>
+    </div>
+    <div class="value-grid">
+      <div class="value-card">
+        <h3 data-i18n="what.v1h">Say it in plain language</h3>
+        <p data-i18n="what.v1p">No setup per task. Your agent reads every skill's description and loads the one that fits — “design a landing page” never triggers the stock analyst.</p>
+      </div>
+      <div class="value-card">
+        <h3 data-i18n="what.v2h">Portable across harnesses</h3>
+        <p data-i18n="what.v2p">The skills work with OpenCode, Hermes Agent, Claude Code, Qwen Code and DeepSeek Harness — one skills tree, host-specific behavior stays in adapters.</p>
+      </div>
+      <div class="value-card">
+        <h3 data-i18n="what.v3h">Local & private</h3>
+        <p data-i18n="what.v3p">No API keys, no external accounting. Costs and token speeds are measured from OpenCode's own local event stream — your data stays on your machine.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="projects">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 data-i18n="projects.h">The four projects</h2>
+      <p class="section-sub" data-i18n="projects.sub">Each project works on its own — together they are the suite.</p>
+    </div>
+    <div class="cards-grid">
+      <article class="card">
+        <div class="card-top">
+          <h3>OverAllSkills</h3>
+          <span class="type-badge skills" data-i18n="projects.skills.badge">Skill collection</span>
+        </div>
+        <p data-i18n="projects.skills.p">A curated, modular skill collection: 18 skills in five areas (work, engineering, design, docs, finance). Every description names the task, the result and its boundaries — confusable requests split cleanly.</p>
+        <div class="card-links">
+          <a href="https://github.com/M-BSquared/OverAllSkills" data-i18n="projects.github">GitHub</a>
+          <a href="https://m-bsquared.github.io/OverAllSkills/" data-i18n="projects.skills.site">Interactive site &amp; downloads</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>OverAllCost</h3>
+          <span class="type-badge" data-i18n="projects.plugin.badge">OpenCode plugin</span>
+        </div>
+        <p data-i18n="projects.cost.p">Total, week, today, session and agent costs — right in your OpenCode desktop UI and terminal TUI footer. Model breakdown panel, history chart, currencies and four languages.</p>
+        <div class="card-links">
+          <a href="https://github.com/M-BSquared/OverAllCost" data-i18n="projects.github2">GitHub</a>
+          <a href="#plugin-cost" data-i18n="projects.more">More below ↓</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>OverAllTokenSpeed</h3>
+          <span class="type-badge" data-i18n="projects.plugin.badge2">OpenCode plugin</span>
+        </div>
+        <p data-i18n="projects.ts.p">Average tokens/s of every running model and task — composer pill, live graph, per-session token usage and a per-model breakdown in the desktop app, plus a sparkline footer strip in the terminal.</p>
+        <div class="card-links">
+          <a href="https://github.com/M-BSquared/OverAllTokenSpeed" data-i18n="projects.github3">GitHub</a>
+          <a href="#plugin-tokenspeed" data-i18n="projects.more2">More below ↓</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>OverAllOtto</h3>
+          <span class="type-badge" data-i18n="projects.plugin.badge3">OpenCode plugin</span>
+        </div>
+        <p data-i18n="projects.otto.p">The OpenCode desktop mascot in Clippy style: Otto is an O with two eyes who hops around while your request runs, celebrates successes, stumbles over errors — and rotates through a bag full of gags.</p>
+        <div class="card-links">
+          <a href="https://github.com/M-BSquared/OverAllOtto" data-i18n="projects.github4">GitHub</a>
+          <a href="#plugin-otto" data-i18n="projects.more3">More below ↓</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="skills">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 data-i18n="skills.h">18 skills, five areas</h2>
+      <p class="section-sub" data-i18n="skills.sub">From OverAllSkills — every skill works alone, multi-part requests hand off cleanly.</p>
+    </div>
+    <p class="how-note"><strong data-i18n="skills.note.lead">How it works:</strong> <span data-i18n="skills.note.body">you ask in your own words; the agent picks the skill from its description. One skill leads, a second joins only for a concrete step — every handoff uses the same block: files · decisions made · open points · wanted result.</span></p>
+    <div id="skills-root"><!-- rendered by app.js from data.js --></div>
+  </div>
+</section>
+
+<section class="section" id="plugins">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 data-i18n="plugins.h">Three plugins for OpenCode</h2>
+      <p class="section-sub" data-i18n="plugins.sub">Desktop GUI and terminal TUI surfaces, live-reloading options, no API keys.</p>
+    </div>
+
+    <!-- ============ OverAllCost ============ -->
+    <article class="plugin-block" id="plugin-cost">
+      <div class="plugin-head">
+        <h3>OverAllCost</h3>
+        <code class="plugin-id">M-BSquared.overall-cost</code>
+      </div>
+      <p class="plugin-lead" data-i18n="plugins.cost.lead">Total, today, session and agent costs — right under your chat in OpenCode Desktop and as a footer strip in the terminal TUI. Prices come from OpenCode's own stats API (models.dev catalog): no API keys, no local accounting.</p>
+      <ul class="feature-list">
+        <li data-i18n-html="plugins.cost.f1"><strong>Total · Week · Today · Session · Agents</strong> — global stats refreshed every 60 s and after every model call; zero rows hide themselves.</li>
+        <li data-i18n-html="plugins.cost.f2"><strong>Model breakdown panel</strong> — top-N models by cost with token lines, plus a sessions panel for your most expensive conversations.</li>
+        <li data-i18n-html="plugins.cost.f3"><strong>History chart</strong> — hourly/daily bars stacked per model with an activity line; hover the Stats row and it peeks open beside the panel.</li>
+        <li data-i18n-html="plugins.cost.f4"><strong>Currencies & languages</strong> — USD/EUR/GBP/JPY/CNY via native ICU, labels in de/en/fr/es, US-style decimals on request.</li>
+      </ul>
+      <div class="shots">
+        <figure class="shot">
+          <img src="img/cost-banner.png" alt="OverAllCost banner — the cost bar under a chat" loading="lazy" width="1800" height="430">
+          <figcaption data-i18n="plugins.cost.cap1">The cost bar under the chat — real session data (USD).</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="img/cost-chart.png" alt="OverAllCost history chart beside the model panel" loading="lazy" width="1724" height="590">
+          <figcaption data-i18n="plugins.cost.cap2">The history chart opens beside the model panel — stacked per model, tab-synced.</figcaption>
+        </figure>
+      </div>
+      <div class="codeblock">
+        <pre><code>git clone https://github.com/M-BSquared/OverAllCost.git ~/.config/opencode/plugins/overallcost</code></pre>
+        <button class="copy-btn" type="button" data-i18n="common.copy">Copy</button>
+      </div>
+      <p><a href="https://github.com/M-BSquared/OverAllCost" data-i18n="plugins.cost.link">Full docs, options & screenshots →</a></p>
+    </article>
+
+    <!-- ============ OverAllTokenSpeed ============ -->
+    <article class="plugin-block" id="plugin-tokenspeed">
+      <div class="plugin-head">
+        <h3>OverAllTokenSpeed</h3>
+        <code class="plugin-id">M-BSquared.overall-token-speed</code>
+      </div>
+      <p class="plugin-lead" data-i18n="plugins.ts.lead">Average tokens/s of every running model and task — measured live from OpenCode's own event stream. A composer pill shows the routed session's speed; click it for the graph, token usage and a per-model breakdown.</p>
+      <ul class="feature-list">
+        <li data-i18n-html="plugins.ts.f1"><strong>Session scope first</strong> — the pill follows your session including subagents; while the main agent waits on one subagent, that subagent's tok/s is what you see.</li>
+        <li data-i18n-html="plugins.ts.f2"><strong>Rolling average & peak</strong> — token-weighted over the last 5 calls per model, so single spikes don't dominate; every row also shows the best burst of the session.</li>
+        <li data-i18n-html="plugins.ts.f3"><strong>Speed coloring</strong> — red below 15 tok/s, amber below 40, green above: slow subagents stand out at a glance. The LED pulses through the whole execution.</li>
+        <li data-i18n-html="plugins.ts.f4"><strong>Persisted & private</strong> — graph and averages survive restarts; everything is measured locally, no API keys, no external accounting.</li>
+      </ul>
+      <div class="shots">
+        <figure class="shot">
+          <img src="img/tokenspeed-desktop.png" alt="OverAllTokenSpeed composer pill and card popover with live graph" loading="lazy" width="715" height="792">
+          <figcaption data-i18n="plugins.ts.cap1">Composer pill + card popover — session graph, token row, model breakdown.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="img/tokenspeed-tui.png" alt="OverAllTokenSpeed TUI footer strip while the agent streams" loading="lazy" width="1520" height="288">
+          <figcaption data-i18n="plugins.ts.cap2">The terminal footer with live measurements and a Unicode sparkline.</figcaption>
+        </figure>
+      </div>
+      <div class="codeblock">
+        <pre><code>git clone https://github.com/M-BSquared/OverAllTokenSpeed.git ~/.config/opencode/plugins/overalltokenspeed</code></pre>
+        <button class="copy-btn" type="button" data-i18n="common.copy">Copy</button>
+      </div>
+      <p><a href="https://github.com/M-BSquared/OverAllTokenSpeed" data-i18n="plugins.ts.link">Full docs, options & screenshots →</a></p>
+    </article>
+
+    <!-- ============ OverAllOtto ============ -->
+    <article class="plugin-block" id="plugin-otto">
+      <div class="plugin-head">
+        <h3 data-i18n="plugins.otto.h">OverAllOtto</h3>
+        <code class="plugin-id">M-BSquared.overall-otto</code>
+        <svg class="otto-small" viewBox="0 0 120 130" aria-hidden="true" style="margin-left:auto">
+          <ellipse cx="60" cy="122" rx="30" ry="5" fill="rgba(0,0,0,0.45)"/>
+          <circle cx="60" cy="62" r="40" fill="none" stroke="#ff8a2a" stroke-width="13"/>
+          <g class="otto-eyes">
+            <ellipse cx="47" cy="56" rx="8.5" ry="9.5" fill="#ffffff"/>
+            <ellipse cx="73" cy="56" rx="8.5" ry="9.5" fill="#ffffff"/>
+            <circle cx="48.5" cy="57.5" r="3.8" fill="#1b202c"/>
+            <circle cx="74.5" cy="57.5" r="3.8" fill="#1b202c"/>
+          </g>
+        </svg>
+      </div>
+      <p class="plugin-lead" data-i18n="plugins.otto.lead">The OpenCode desktop mascot in Clippy style — no ASCII art, a real SVG figure with fluid CSS animations that hops around over the chat and the input box while a request runs.</p>
+      <ul class="feature-list">
+        <li data-i18n-html="plugins.otto.f1"><strong>Gag robot</strong> — a draw-bag rotation: blinking, waving, handstands, “I got it!” moments, jokes and costume changes; every gag comes up before one repeats.</li>
+        <li data-i18n-html="plugins.otto.f2"><strong>Mouse play</strong> — his pupils follow your cursor; grab him and drag him around (he dangles), drop him with swing and he rolls away bouncing off the window edges.</li>
+        <li data-i18n-html="plugins.otto.f3"><strong>Moods & outcomes</strong> — joy jumps with confetti on success, stumbling “oops…” on errors, a yawn and a nap when nothing happens for a long time.</li>
+        <li data-i18n-html="plugins.otto.f4"><strong>Fully configurable</strong> — size, speed, color (preset or hex), gag rate, costumes, snake transformation; every option reloads the plugin live.</li>
+      </ul>
+      <div class="codeblock">
+        <pre><code>git clone https://github.com/M-BSquared/OverAllOtto.git ~/.config/opencode/plugins/overallootto</code></pre>
+        <button class="copy-btn" type="button" data-i18n="common.copy">Copy</button>
+      </div>
+      <p><a href="https://github.com/M-BSquared/OverAllOtto" data-i18n="plugins.otto.link">Full docs, options & installation →</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="install">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 data-i18n="install.h">Get the whole suite in three steps</h2>
+      <p class="section-sub" data-i18n="install.sub">Everything installs into OpenCode's global config directory — no build step for users, options reload live.</p>
+    </div>
+    <ol class="steps">
+      <li>
+        <h3 data-i18n="install.s1.h">Install OpenCode (if you haven't)</h3>
+        <p data-i18n="install.s1.p">Any provider/model works. Terminal CLI:</p>
+        <div class="codeblock">
+          <pre><code>curl -fsSL https://opencode.ai/v2/install | bash</code></pre>
+          <button class="copy-btn" type="button" data-i18n="common.copy">Copy</button>
+        </div>
+      </li>
+      <li>
+        <h3 data-i18n="install.s2.h">Clone what you want</h3>
+        <p data-i18n="install.s2.p">Plugins go into OpenCode's plugin directory (auto-discovered); the skills are one tree you point your config at:</p>
+        <div class="codeblock">
+          <pre><code>git clone https://github.com/M-BSquared/OverAllSkills.git ~/wherever/OverAllSkills</code></pre>
+          <button class="copy-btn" type="button" data-i18n="common.copy">Copy</button>
+        </div>
+      </li>
+      <li>
+        <h3 data-i18n="install.s3.h">Register & verify</h3>
+        <p data-i18n="install.s3.p">Add the entries to <code>~/.config/opencode/opencode.json</code> (plugins) and your skills path — then check:</p>
+        <div class="codeblock">
+          <pre><code>{
+  "skills": ["~/wherever/OverAllSkills/skills"],
+  "plugins": [
+    { "package": "~/.config/opencode/plugins/overallcost" },
+    { "package": "~/.config/opencode/plugins/overalltokenspeed" },
+    { "package": "~/.config/opencode/plugins/overallootto" }
+  ]
+}</code></pre>
+          <button class="copy-btn" type="button" data-i18n="common.copy">Copy</button>
+        </div>
+        <div class="codeblock">
+          <pre><code>opencode plugin list   # → M-BSquared.overall-cost (local) …</code></pre>
+          <button class="copy-btn" type="button" data-i18n="common.copy">Copy</button>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="links">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 data-i18n="links.h">All the links in one place</h2>
+      <p class="section-sub" data-i18n="links.sub">Star what you like, fork what helps, spread the word.</p>
+    </div>
+    <div class="link-grid">
+      <a class="link-card" href="https://github.com/M-BSquared/OverAllSkills">
+        <h3>M-BSquared/OverAllSkills</h3>
+        <p data-i18n="links.skills.p">The skill collection — 18 skills, five areas, portable across harnesses.</p>
+        <span class="card-links"><span data-i18n="links.open">Open on GitHub →</span></span>
+      </a>
+      <a class="link-card" href="https://github.com/M-BSquared/OverAllCost">
+        <h3>M-BSquared/OverAllCost</h3>
+        <p data-i18n="links.cost.p">Costs in the desktop bar and terminal footer — with chart, panels and i18n.</p>
+        <span class="card-links"><span data-i18n="links.open">Open on GitHub →</span></span>
+      </a>
+      <a class="link-card" href="https://github.com/M-BSquared/OverAllTokenSpeed">
+        <h3>M-BSquared/OverAllTokenSpeed</h3>
+        <p data-i18n="links.ts.p">Live tokens/s per model and session — pill, graph, sparkline footer.</p>
+        <span class="card-links"><span data-i18n="links.open">Open on GitHub →</span></span>
+      </a>
+      <a class="link-card" href="https://github.com/M-BSquared/OverAllOtto">
+        <h3>M-BSquared/OverAllOtto</h3>
+        <p data-i18n="links.otto.p">The desktop mascot — gags, costumes, physics and all.</p>
+        <span class="card-links"><span data-i18n="links.open">Open on GitHub →</span></span>
+      </a>
+    </div>
+    <div class="share-row">
+      <button class="btn ghost" id="copy-page-link" type="button" data-i18n="links.copylink">Copy link to this page</button>
+      <a class="btn ghost" href="https://github.com/M-BSquared/OverAllSkills" data-i18n="links.star">Star the repos on GitHub ★</a>
+    </div>
+    <p class="section-sub" style="margin-top:2rem" data-i18n="links.badge.hint">Embedding OverAllSuite in your README?</p>
+    <div class="codeblock">
+      <pre><code>[![OverAllSuite](https://img.shields.io/badge/OverAll-Suite-ff8a2a)](https://m-bsquared.github.io/OverAllSuite/)</code></pre>
+      <button class="copy-btn" type="button" data-i18n="common.copy">Copy</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-grid">
+    <span data-i18n="footer.made">OverAllSuite — MIT © 2026 Maximilian Böck (M-BSquared)</span>
+    <span>
+      <a href="https://github.com/M-BSquared/OverAllSkills" data-i18n="footer.skills">Skills</a> ·
+      <a href="https://github.com/M-BSquared/OverAllCost">OverAllCost</a> ·
+      <a href="https://github.com/M-BSquared/OverAllTokenSpeed">OverAllTokenSpeed</a> ·
+      <a href="https://github.com/M-BSquared/OverAllOtto">OverAllOtto</a>
+    </span>
+  </div>
+  <div class="wrap disclaimer" data-i18n="footer.disclaimer">Independent project by M-BSquared — not affiliated with or endorsed by the OpenCode project. All trademarks belong to their respective owners.</div>
+</footer>
+
+</body>
+</html>
